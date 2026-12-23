@@ -4,4 +4,4 @@ o	Custom Market Indices & Credit Tracking: Constructed preferred stock indices s
 o	Spread-Trading & Venue Microstructure: Added ticker-level historical bid-ask spread distributions, execution venue flow tracking, and real-time spread-reversion alerts.
 o	CEF Debt-Coverage & Call-Risk Alert Model: Modeled debt-coverage ratios for closed-end funds with outstanding preferred stock to flag elevated call probabilities and potential call/repricing risk. (based on 1940 Investment Company Act Rules)
 o	Common vs. Preferred Capital Structure & Tail-Risk Model (Excel / Quantitative Modeling): Built a multi-sheet model comparing common stock against fixed rate preferreds on OAS, tail risk (Cornish-Fisher MVaR, Modified Sharpe), and after-tax yield efficiency. To understand historically which one is preferable based on investor view.
-<img width="468" height="215" alt="image" src="https://github.com/user-attachments/assets/abd1cd09-1b33-41f9-80ea-de2418d9df13" />
+
