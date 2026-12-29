@@ -10,3 +10,5 @@ o	CEF Debt-Coverage & Call-Risk Alert Model: Modeled debt-coverage ratios for cl
 
 o	Common vs. Preferred Capital Structure & Tail-Risk Model (Excel / Quantitative Modeling): Built a multi-sheet model comparing common stock against fixed rate preferreds on OAS, tail risk (Cornish-Fisher MVaR, Modified Sharpe), and after-tax yield efficiency. To understand historically which one is preferable based on investor view.
 
+o By using the link you can achieve the demo version of the platform. 
+      https://pref-intelligence-venue.vercel.app/
