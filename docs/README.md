@@ -11,7 +11,7 @@ page, so each can be developed further without touching the others.
 
 ## Live demo
 
-**Demo:** _link added after the first Vercel deploy_. The public demo runs on **synthetic data with invented
+**Demo:** https://pref-intelligence-venue.vercel.app. The public demo runs on **synthetic data with invented
 tickers** (no FinKit key, nothing live), so it shows how the modules work, not real market levels.
 
 | | |
