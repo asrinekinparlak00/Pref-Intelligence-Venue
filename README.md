@@ -12,3 +12,5 @@ o	Common vs. Preferred Capital Structure & Tail-Risk Model (Excel / Quantitative
 
 o By using the link you can achieve the demo version of the platform. 
       https://pref-intelligence-venue.vercel.app/
+
+Technical documentation, screenshots and setup: [docs/README.md](docs/README.md)
